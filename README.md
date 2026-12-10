@@ -45,8 +45,9 @@ Working through small, well-scoped issues in other people's projects:
 
 ## Stack
 
-**Languages** Python · JavaScript/TypeScript · C++ · SQL
-**Backend** Node.js · Express · Flask · Django · PostgreSQL · Redis concepts
+**Languages** Python · JavaScript/TypeScript · C++ · SQL  
+**Backend** Node.js · Express · Flask · Django · PostgreSQL · Redis concepts  
+**Frontend and mobile** React · React Native (Expo) · Next.js  
 **Tools** Git · Docker · AWS (EC2) · Render · Cloudflare
 
 ## Ask me about
