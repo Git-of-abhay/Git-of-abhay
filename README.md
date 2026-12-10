@@ -29,13 +29,13 @@ At Ecowell (private code) I cut a screen's response time from 6.7 s to 0.15 s, a
 
 ## Open source
 
-Working through small, well-scoped issues in other people's projects:
+Small, well-scoped contributions to other people's projects:
 
 | Repo | Change | Status |
 |---|---|---|
-| [herdr-jev](https://github.com/flaviomartil/herdr-jev) | [`--version` reads from `package.json`](https://github.com/flaviomartil/herdr-jev/pull/30) | open |
+| [herdr-jev](https://github.com/flaviomartil/herdr-jev) | [`--version` reads from `package.json`](https://github.com/flaviomartil/herdr-jev/pull/30) | merged |
 | [herdr-jev](https://github.com/flaviomartil/herdr-jev) | [tests for the bounded file readers](https://github.com/flaviomartil/herdr-jev/pull/31) | open |
-| [herdr-jev](https://github.com/flaviomartil/herdr-jev) | [tests for office room assignment](https://github.com/flaviomartil/herdr-jev/pull/32) | open |
+| [herdr-jev](https://github.com/flaviomartil/herdr-jev) | [tests for office room assignment](https://github.com/flaviomartil/herdr-jev/pull/32) | merged |
 
 ## Right now
 
