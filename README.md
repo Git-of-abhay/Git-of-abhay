@@ -25,7 +25,7 @@ Analytics for Codeforces profiles.
 
 ## Production work
 
-At Ecowell (private code) I cut a screen's response time from 6.7 s to 0.15 s, about 45× on half a CPU. The write-up, with the before and after numbers, is on the blog: [How I made Ecowell 40 times faster on half a CPU](https://abhay-portfolio.pages.dev/blog/how-i-made-ecowell-40-times-faster-on-half-a-cpu/).
+At Ecowell (private code) I cut a screen's response time from 6.7 s to 0.15 s, about 45×, ending on half a CPU (load test with 10 simulated users; the before and after servers differed). The write-up, with the before and after numbers, is on the blog: [How I made Ecowell 40 times faster on half a CPU](https://abhay-portfolio.pages.dev/blog/how-i-made-ecowell-40-times-faster-on-half-a-cpu/).
 
 ## Open source
 
@@ -34,8 +34,13 @@ Small, well-scoped contributions to other people's projects:
 | Repo | Change | Status |
 |---|---|---|
 | [herdr-jev](https://github.com/flaviomartil/herdr-jev) | [`--version` reads from `package.json`](https://github.com/flaviomartil/herdr-jev/pull/30) | merged |
-| [herdr-jev](https://github.com/flaviomartil/herdr-jev) | [tests for the bounded file readers](https://github.com/flaviomartil/herdr-jev/pull/31) | open |
+| [herdr-jev](https://github.com/flaviomartil/herdr-jev) | [short error instead of a stack trace when a key is missing](https://github.com/flaviomartil/herdr-jev/pull/51) | merged |
+| [herdr-jev](https://github.com/flaviomartil/herdr-jev) | [tests for the bounded file readers](https://github.com/flaviomartil/herdr-jev/pull/31) | merged |
 | [herdr-jev](https://github.com/flaviomartil/herdr-jev) | [tests for office room assignment](https://github.com/flaviomartil/herdr-jev/pull/32) | merged |
+| [herdr-jev](https://github.com/flaviomartil/herdr-jev) | [tests for the state-folder check](https://github.com/flaviomartil/herdr-jev/pull/48) | merged |
+| [herdr-jev](https://github.com/flaviomartil/herdr-jev) | [tests for office dirt counts and paper pile](https://github.com/flaviomartil/herdr-jev/pull/50) | merged |
+| [herdr-jev](https://github.com/flaviomartil/herdr-jev) | [docs for the statusline environment variables](https://github.com/flaviomartil/herdr-jev/pull/47) | merged |
+| [order-updates](https://github.com/sentdm-examples/order-updates) | [`Idempotency-Key` header for order creation](https://github.com/sentdm-examples/order-updates/pull/14) | open, changes requested |
 
 ## Right now
 
